@@ -1,0 +1,23 @@
+/* Navbar hover effect */
+.navbar .nav-link {
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+    color: #f1df36 !important;   /* yellow highlight */
+    transform: translateY(-2px);
+}
+
+/* underline animation */
+.navbar .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: #ffeb3b;
+    transition: width 0.3s ease;
+
+}
